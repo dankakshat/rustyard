@@ -1,0 +1,8 @@
+name = "VeloceHover-Converter"
+repository = "https://github.com/dankakshat/VeloceHover-Converter"
+description = "Pure-Rust desktop file converter with a frosted-glass, translucent, scroll-to-spin radial wheel. Hover or drag a file + tap Left Shift to convert images, PDFs, DOCX, Markdown, data, video & audio locally on Windows, Linux, and macOS."
+category = "productivity"
+icon = "https://raw.githubusercontent.com/dankakshat/VeloceHover-Converter/HEAD/assets/preview.png"
+binaries = ["velocehover-converter"]
+gui = true
+keywords = ["file-converter", "radial-menu", "hover", "frosted-glass", "image", "pdf", "docx", "markdown", "csv", "json", "yaml", "ffmpeg"]
